@@ -3,6 +3,7 @@
 
 Writes one short DIY recipe recreating the Dior Sauvage scent at home
 from its public notes to entry.txt. Deterministic, stdlib only, no network.
+Concentration: 15% EDP — 4.5 ml concentrate in 30 ml total.
 Run: python3 main.py  (writes <output>/entry.txt, /output when present)
 """
 
